@@ -106,7 +106,6 @@
     ],
     "sdDatePublished": "2025-06-11T14:23:07.233541Z",
     "url": "https://iliad-registry.inesctec.pt/collections/apkg/items/urn:apkg:tool:inesctec:pt:virtual-choreographies-generator:0.2.1?f=cwl",
-    "license": null,
     "code_repository": "https://pipe-drive.inesctec.pt/application-packages/tools/virtual-choreographies-generator/virtual_choreographies_generator_0_2_1.cwl",
     "source_organization": [
       {
@@ -130,5 +129,19 @@
     ],
     "family": "urn:apkg:tool:inesctec:pt:virtual-choreographies-generator"
   },
-  "id": "urn:apkg:tool:inesctec:pt:virtual-choreographies-generator:0.2.1"
+  "id": "urn:apkg:tool:inesctec:pt:virtual-choreographies-generator:0.2.1",
+  "links": [
+    {
+      "rel": "self",
+      "type": "application/geo+json",
+      "title": "This record",
+      "href": "https://iliad-registry.inesctec.pt/collections/apkg/items/urn:apkg:tool:inesctec:pt:virtual-choreographies-generator:0.2.1"
+    },
+    {
+      "rel": "collection",
+      "type": "application/json",
+      "title": "ILIAD APKG registry collection",
+      "href": "https://iliad-registry.inesctec.pt/collections/apkg"
+    }
+  ]
 }

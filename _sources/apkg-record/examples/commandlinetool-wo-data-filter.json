@@ -101,7 +101,6 @@
     ],
     "sdDatePublished": "2025-06-11T14:22:57.804762Z",
     "url": "https://iliad-registry.inesctec.pt/collections/apkg/items/urn:apkg:tool:inesctec:pt:wo-data-filter:0.1.0?f=cwl",
-    "license": null,
     "code_repository": "https://pipe-drive.inesctec.pt/application-packages/tools/wo-data-processing/wo_data_processing_0_1_0.cwl",
     "source_organization": [
       {
@@ -125,5 +124,19 @@
     ],
     "family": "urn:apkg:tool:inesctec:pt:wo-data-filter"
   },
-  "id": "urn:apkg:tool:inesctec:pt:wo-data-filter:0.1.0"
+  "id": "urn:apkg:tool:inesctec:pt:wo-data-filter:0.1.0",
+  "links": [
+    {
+      "rel": "self",
+      "type": "application/geo+json",
+      "title": "This record",
+      "href": "https://iliad-registry.inesctec.pt/collections/apkg/items/urn:apkg:tool:inesctec:pt:wo-data-filter:0.1.0"
+    },
+    {
+      "rel": "collection",
+      "type": "application/json",
+      "title": "ILIAD APKG registry collection",
+      "href": "https://iliad-registry.inesctec.pt/collections/apkg"
+    }
+  ]
 }

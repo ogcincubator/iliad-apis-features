@@ -252,5 +252,19 @@
     ],
     "family": "urn:apkg:workflow:meeo_srl:it:oilspill_pipeline_medslik_156"
   },
-  "id": "urn:apkg:workflow:meeo_srl:it:oilspill_pipeline_medslik_156:1.0.0"
+  "id": "urn:apkg:workflow:meeo_srl:it:oilspill_pipeline_medslik_156:1.0.0",
+  "links": [
+    {
+      "rel": "self",
+      "type": "application/geo+json",
+      "title": "This record",
+      "href": "https://iliad-registry.inesctec.pt/collections/apkg/items/urn:apkg:workflow:meeo_srl:it:oilspill_pipeline_medslik_156:1.0.0"
+    },
+    {
+      "rel": "collection",
+      "type": "application/json",
+      "title": "ILIAD APKG registry collection",
+      "href": "https://iliad-registry.inesctec.pt/collections/apkg"
+    }
+  ]
 }
